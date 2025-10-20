@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_demo_demo_components",
+  "info": {
+    "displayName": "demo_component",
+    "icon": "arrowDown"
+  },
+  "options": {},
+  "attributes": {
+    "sub_field_one": {
+      "type": "string"
+    },
+    "sub_field_two": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
